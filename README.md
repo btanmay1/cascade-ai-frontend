@@ -8,12 +8,7 @@
 
 ## How it works
 
-```mermaid
-flowchart LR
-    I[Daily check-in<br/>sleep, mood, work, money] --> S[Scores for body, mind,<br/>work and money]
-    S --> B[Biggest bottleneck]
-    B --> A([One thing to<br/>do next])
-```
+<p align="center"><img src="docs/diagrams/how-it-works.png" alt="How it works: Daily check-in sleep, mood, work, money, Scores for body, mind, work and money, Biggest bottleneck, One thing to do next" width="784"></p>
 
 ## Screens
 
